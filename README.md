@@ -67,7 +67,7 @@ env.host 10.1.2.14
 env.port 9200
 env.node pinky rat
 env.user johnsmith
-env.user passw0rd
+env.pass passw0rd
 ```
 
 ## License
